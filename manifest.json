@@ -10,16 +10,16 @@
         "7b": {
           "name": "Waveshare ESP32-P4 7B",
           "file": "firmware/1.0.3/MeshOS-Desktop-7b-1.0.3.zip",
-          "size": 6974835,
-          "sha256": "299665cd559588ecae159a65d31a134a16897bb8e30d582ffb24d470ae8d0bb1",
+          "size": 6974826,
+          "sha256": "e1ab02e3bfeea4d33ca6453b75739267c1f6b3c2572f96b91283741971e590fd",
           "chip": "ESP32-P4",
           "bmup": "meshos-desktop-waveshare_esp32p4_7b.bmup"
         },
         "ws35": {
           "name": "Waveshare ESP32-P4 3.5",
           "file": "firmware/1.0.3/MeshOS-Desktop-ws35-1.0.3.zip",
-          "size": 6958473,
-          "sha256": "41a76ec41b54f1bade45429481c25e2d91bbbb42e9fe29db9e9ea10be4e93f54",
+          "size": 6958471,
+          "sha256": "95cac8869c276054206cb711cff63cb08a0e95a2b84606da8229de1e70c7672b",
           "chip": "ESP32-P4",
           "bmup": "meshos-desktop-waveshare_esp32p4_35.bmup"
         }
