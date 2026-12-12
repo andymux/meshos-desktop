@@ -1,0 +1,30 @@
+# MeshOS Desktop
+
+MeshOS Desktop for ESP32-P4 boards, based on BMDS by Jason Howard (MIT licence, see `NOTICE`).
+This repository holds the built firmware only.
+
+## Installing
+
+Use the MeshOS configurator at https://meshcore.co.uk/configurator/ and pick your board. It reads
+`manifest.json` here and flashes the board's full image set from `firmware/<version>/`.
+
+By hand: unzip your board's `MeshOS-Desktop-<board>-<version>.zip` and, inside that folder, run
+
+    esptool --chip esp32p4 write-flash @flash_args
+
+A full install replaces the bootloader, the OS, the recovery system and the built-in apps. Settings and
+installed apps live on the microSD card and are kept.
+
+## Updates
+
+Each release also has one update package per board. A board fetches its own from the newest release:
+
+    https://github.com/andymux/meshos-desktop/releases/latest/download/meshos-desktop-BOARD.bmup
+
+| Board | Full install | Update package |
+|---|---|---|
+| Waveshare ESP32-P4-WIFI6-Touch-LCD-7B | `MeshOS-Desktop-7b-<version>.zip` | `meshos-desktop-waveshare_esp32p4_7b.bmup` |
+| Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5 | `MeshOS-Desktop-ws35-<version>.zip` | `meshos-desktop-waveshare_esp32p4_35.bmup` |
+
+Updates are signed with MeshOS Desktop's update key (id `1ed6961bdca4b703`): a board installs them from the
+MeshOS App Store ("MeshOS Desktop" row) and checks the board and the signature first.

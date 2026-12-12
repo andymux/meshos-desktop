@@ -1,0 +1,30 @@
+{
+  "product": "MeshOS Desktop",
+  "chip": "ESP32-P4",
+  "versions": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-12",
+      "notes": "The first public release of MeshOS Desktop, our own operating system for ESP32-P4 boards. It turns the board into a small desktop computer: windows, a launcher, a terminal, Wi-Fi, and apps you install from the MeshOS App Store, with MeshOS Chat and the other radio apps running alongside everything else.\n\nBoards:\n\n\u2022 Waveshare ESP32-P4-WIFI6-Touch-LCD-7B\n\u2022 Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5\n\nMore boards will follow.\n\nInstalling:\n\nUse the MeshOS configurator at https://meshcore.co.uk/configurator/: pick Waveshare, then your board, then MeshOS Desktop. This is a full install: it replaces the bootloader, the OS, the recovery system and the built-in apps. Your settings and the apps you install live on the microSD card, so they are kept.\n\nTo flash by hand instead, unzip your board's MeshOS-Desktop-<board>-1.0.3.zip and, inside that folder, run:\n\n  esptool --chip esp32p4 write-flash @flash_args\n\nAfter that, updates come over the network: open the MeshOS App Store and use the MeshOS Desktop row.\n\nWhat's in it:\n\n\u2022 MeshOS App Store, built in and on the desktop: install, update and remove apps by category, with Mesh & Radio first.\n\u2022 Software updates through the App Store. The board checks that each update is for its own board and is signed by MeshOS before it installs it. A recovery system stays on the board in case an update is interrupted.\n\u2022 Wi-Fi Firmware app, for setting up the board's Wi-Fi and Bluetooth chip.\n\u2022 Standby settings: dim after, screen off after, and Wake on touch. Turn Wake on touch off and only a key, the mouse or the board's button wakes the screen, so a touch in a pocket or bag leaves it off.\n\u2022 7B: a LoRa module setting (Ebyte E22-900M33S or a plain SX1262 on the LoRa header). The radio apps start the build made for your module, and the first one to start asks if it isn't set.\n\u2022 3.5: battery level and charging from the board's power chip. Windows too tall for the 320-row screen are made shorter, so their title bar and close button stay in reach.\n\u2022 Smoother radio apps: MeshOS Chat's screen and its radio engine no longer share a processor core with other programs.\n\u2022 A plain-colour desktop background by default, or the circuit pattern if you choose a pattern.\n\u2022 From BMDS 0.4.0: encrypted (TLS) connections for programs, a ROM you can add your own files to, SSH, AngelScript scripting, and Linux-style access to GPIO, I2C, SPI, UART, PWM and ADC for programs.\n\nCredits:\n\nMeshOS Desktop is built on BMDS by Jason Howard (MIT licence). The licences of the third-party software it includes are on the board, under /rom/share/licenses.",
+      "boards": {
+        "7b": {
+          "name": "Waveshare ESP32-P4 7B",
+          "file": "firmware/1.0.3/MeshOS-Desktop-7b-1.0.3.zip",
+          "size": 6974835,
+          "sha256": "299665cd559588ecae159a65d31a134a16897bb8e30d582ffb24d470ae8d0bb1",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-waveshare_esp32p4_7b.bmup"
+        },
+        "ws35": {
+          "name": "Waveshare ESP32-P4 3.5",
+          "file": "firmware/1.0.3/MeshOS-Desktop-ws35-1.0.3.zip",
+          "size": 6958473,
+          "sha256": "41a76ec41b54f1bade45429481c25e2d91bbbb42e9fe29db9e9ea10be4e93f54",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-waveshare_esp32p4_35.bmup"
+        }
+      }
+    }
+  ],
+  "latest": "1.0.3"
+}
