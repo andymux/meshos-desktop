@@ -25,6 +25,7 @@ Each release also has one update package per board. A board fetches its own from
 |---|---|---|
 | Waveshare ESP32-P4-WIFI6-Touch-LCD-7B | `MeshOS-Desktop-7b-<version>.zip` | `meshos-desktop-waveshare_esp32p4_7b.bmup` |
 | Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5 | `MeshOS-Desktop-ws35-<version>.zip` | `meshos-desktop-waveshare_esp32p4_35.bmup` |
+| Olimex ESP32-P4-PC | `MeshOS-Desktop-olimex-<version>.zip` | `meshos-desktop-olimex_esp32p4_pc.bmup` |
 
 Updates are signed with MeshOS Desktop's update key (id `1ed6961bdca4b703`): a board installs them from the
 MeshOS App Store ("MeshOS Desktop" row) and checks the board and the signature first.
