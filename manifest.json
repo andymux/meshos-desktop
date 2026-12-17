@@ -3,6 +3,53 @@
   "chip": "ESP32-P4",
   "versions": [
     {
+      "version": "1.0.5",
+      "date": "2026-12-17",
+      "notes": "MeshOS Desktop 1.0.5 for the Waveshare 7B and 3.5, the Olimex ESP32-P4-PC, the Tanmatsu and, new in this release, the Elecrow CrowPanel Advance 5\".\n\nUpdating\n\nOpen the MeshOS App Store and use the MeshOS Desktop row, or do a full install with the MeshOS configurator at https://meshcore.co.uk/configurator/. Your settings and apps on the microSD card are kept.\n\nWhat's new\n\n\u2022 New board: Elecrow CrowPanel Advance 5\" ESP32-P4. The screen is used upright (portrait, USB port at the bottom), with touch, Wi-Fi, the battery level and the App Store. For the LoRa apps, fit an Ebyte E22-900M33S in the board's wireless module socket. Install it with the MeshOS configurator (under Elecrow); after that it updates from the App Store like the other boards.\n\u2022 2.4 GHz in Waterfall on the Waveshare boards. The Wi-Fi chip on the Waveshare 3.5 and 7B can now act as a receiver for the 2.4 GHz band (Wi-Fi, Bluetooth and anything else between 2400 and 2484 MHz), shown live in the Waterfall app while the board stays on its Wi-Fi network. To set it up: install this update; in the App Store, install \"Wi-Fi chip 2.4 GHz firmware\" and update Waterfall; open Wi-Fi Firmware and press Install (about a minute, no buttons or jumpers, your Wi-Fi settings are kept); then in Waterfall press 2.4 GHz (under More). A 3.5 without a LoRa module opens straight into it.\n\u2022 Wi-Fi Firmware on the Waveshare boards. It can now update the Wi-Fi chip on the 3.5 and 7B through the chip's own firmware, so no buttons are needed. Waveshare's original firmware stays on the chip.\n\u2022 MeshOS App Store 1.0.10 built in, so desktop icons for apps installed from the store open their app.\n\nCredits\n\nMeshOS Desktop is built on BMDS by Jason Howard (MIT licence). The licences of the third-party software it includes are on the board, under /rom/share/licenses. The 2.4 GHz firmware for the Wi-Fi chip is a separate App Store package, adapted from ESP-SDR by ESPARGOS (GPL-3.0); its source is on the MeshOS apps repository.",
+      "boards": {
+        "7b": {
+          "name": "Waveshare ESP32-P4 7B",
+          "file": "firmware/1.0.5/MeshOS-Desktop-7b-1.0.5.zip",
+          "size": 7013063,
+          "sha256": "bfb89e85e19199921c261b73eb9c733575b4555fbf7e2c822df7473dd6920720",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-waveshare_esp32p4_7b.bmup"
+        },
+        "crowpanel5": {
+          "name": "Elecrow CrowPanel Advance 5\" ESP32-P4",
+          "file": "firmware/1.0.5/MeshOS-Desktop-crowpanel5-1.0.5.zip",
+          "size": 7037969,
+          "sha256": "f23146d7d6e024bac59a735375867795f6c8b76dde08fb52d44bf2314997784f",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-elecrow_crowpanel_p4_50.bmup"
+        },
+        "olimex": {
+          "name": "Olimex ESP32-P4-PC",
+          "file": "firmware/1.0.5/MeshOS-Desktop-olimex-1.0.5.zip",
+          "size": 6878325,
+          "sha256": "f3f3418747373ac482e8a18d2c39f080b592c9ebc4cf903e67b832dc97a974c9",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-olimex_esp32p4_pc.bmup"
+        },
+        "tanmatsu": {
+          "name": "Tanmatsu",
+          "file": "firmware/1.0.5/MeshOS-Desktop-tanmatsu-1.0.5.zip",
+          "size": 7008817,
+          "sha256": "ed41ac6d4b2527b983b091035ed8ac272a0e605f92361d9767a76b89d81ad7fc",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-tanmatsu.bmup"
+        },
+        "ws35": {
+          "name": "Waveshare ESP32-P4 3.5",
+          "file": "firmware/1.0.5/MeshOS-Desktop-ws35-1.0.5.zip",
+          "size": 6992202,
+          "sha256": "2a1eade9ad812b9c1c9d36946cbfe75d411cb2ad10d8de3bc04e1710aae7b044",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-waveshare_esp32p4_35.bmup"
+        }
+      }
+    },
+    {
       "version": "1.0.4",
       "date": "2026-12-15",
       "notes": "MeshOS Desktop 1.0.4 for the Waveshare 7B and 3.5, the Olimex ESP32-P4-PC and the Tanmatsu.\n\nUpdating\n\nOpen the MeshOS App Store and use the MeshOS Desktop row, or do a full install with the MeshOS configurator at https://meshcore.co.uk/configurator/. Your settings and apps on the microSD card are kept.\n\nWhat's new\n\n\u2022 Saved Wi-Fi networks. The board remembers up to 8 networks. If the one it's on stops working and another saved network is in range, it joins that one. The Wi-Fi window marks saved networks, connects to them without asking for the passphrase again, and has a Forget button.\n\u2022 Wi-Fi country. Set automatically from your time zone (GB for the UK), or set it yourself with the wifi/country setting.\n\u2022 The Wi-Fi window opens straight away, instead of freezing for a few seconds while the board scanned.\n\u2022 More reliable Wi-Fi joining. Failed joins are logged with the reason, and if a network in range keeps refusing the board, the Wi-Fi chip is restarted once.\n\u2022 Updates on a busy board. Installing an update no longer fails with \"Out of memory\" on a board that has been running for a while.\n\u2022 Tanmatsu: MeshOS radio firmware. The Wi-Fi Firmware app can now install MeshOS's build of the Tanmatsu's radio firmware, which the Waterfall app needs for its live spectrum sweep, and put Nicolai's firmware back again. Install \"Tanmatsu radio firmware\" from the App Store first. Your Wi-Fi and Bluetooth settings are kept, and the firmware it replaces is saved to the SD card.\n\u2022 Fixes: a board no longer restarts over and over when its settings table fills up, and tabs that were hidden redraw properly when shown again.\n\nCredits\n\nMeshOS Desktop is built on BMDS by Jason Howard (MIT licence). The licences of the third-party software it includes are on the board, under /rom/share/licenses.",
@@ -81,5 +128,5 @@
       }
     }
   ],
-  "latest": "1.0.4"
+  "latest": "1.0.5"
 }

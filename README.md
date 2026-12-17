@@ -27,6 +27,7 @@ Each release also has one update package per board. A board fetches its own from
 | Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5 | `MeshOS-Desktop-ws35-<version>.zip` | `meshos-desktop-waveshare_esp32p4_35.bmup` |
 | Olimex ESP32-P4-PC | `MeshOS-Desktop-olimex-<version>.zip` | `meshos-desktop-olimex_esp32p4_pc.bmup` |
 | Tanmatsu | `MeshOS-Desktop-tanmatsu-<version>.zip` | `meshos-desktop-tanmatsu.bmup` |
+| Elecrow CrowPanel Advance 5" ESP32-P4 | `MeshOS-Desktop-crowpanel5-<version>.zip` | `meshos-desktop-elecrow_crowpanel_p4_50.bmup` |
 
 Updates are signed with MeshOS Desktop's update key (id `1ed6961bdca4b703`): a board installs them from the
 MeshOS App Store ("MeshOS Desktop" row) and checks the board and the signature first.
