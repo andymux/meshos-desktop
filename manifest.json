@@ -3,6 +3,53 @@
   "chip": "ESP32-P4",
   "versions": [
     {
+      "version": "1.0.6",
+      "date": "2026-12-17",
+      "notes": "MeshOS Desktop 1.0.6 for the Waveshare 7B and 3.5, the Olimex ESP32-P4-PC, the Tanmatsu and the Elecrow CrowPanel Advance 5\".\n\nUpdating\n\nOpen the MeshOS App Store and use the MeshOS Desktop row, or do a full install with the MeshOS configurator at https://meshcore.co.uk/configurator/. Your settings and apps on the microSD card are kept.\n\nWhat's new\n\n\u2022 Waveshare 3.5 upright. The panel menu now offers Portrait Screen and Landscape Screen (the board restarts to change). Held upright, the on-screen keyboard is sized to the screen, and the Wi-Fi window fits the narrow screen, with the passphrase and buttons above the keyboard.\n\u2022 Recovery screen laid out for each board's own screen. The recovery system, which finishes an interrupted update, now draws to the size of the board's screen instead of a fixed HDMI size.\n\u2022 Smoother screen updates. Checking memory use (the taskbar and system monitor do this all the time) no longer pauses the board for up to three quarters of a millisecond.\n\u2022 Elecrow CrowPanel Advance 5\", added in 1.0.5, is now built from the same source as the other boards.\n\nEverything from 1.0.5 is included: 2.4 GHz in Waterfall and the jumper-free Wi-Fi chip update on the Waveshare boards.",
+      "boards": {
+        "7b": {
+          "name": "Waveshare ESP32-P4 7B",
+          "file": "firmware/1.0.6/MeshOS-Desktop-7b-1.0.6.zip",
+          "size": 7014159,
+          "sha256": "4bc2f428570c94439c1a78630f8b114ca2c3ba4a216e452f74997010a6d300f1",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-waveshare_esp32p4_7b.bmup"
+        },
+        "crowpanel5": {
+          "name": "Elecrow CrowPanel Advance 5\" ESP32-P4",
+          "file": "firmware/1.0.6/MeshOS-Desktop-crowpanel5-1.0.6.zip",
+          "size": 7037685,
+          "sha256": "a727eaf278bb34c3351a79b984df157a33cef6e23884f30ba5e96029a89110db",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-elecrow_crowpanel_p4_50.bmup"
+        },
+        "olimex": {
+          "name": "Olimex ESP32-P4-PC",
+          "file": "firmware/1.0.6/MeshOS-Desktop-olimex-1.0.6.zip",
+          "size": 6879312,
+          "sha256": "301c518eb064cb92ff499bfda3d7518b946fdfa11ad60230e9d09820d52a64c6",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-olimex_esp32p4_pc.bmup"
+        },
+        "tanmatsu": {
+          "name": "Tanmatsu",
+          "file": "firmware/1.0.6/MeshOS-Desktop-tanmatsu-1.0.6.zip",
+          "size": 7010173,
+          "sha256": "dde0307160e723b5b30939952a327aafd5ec3346cb7e92d8a039ef6d86bef345",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-tanmatsu.bmup"
+        },
+        "ws35": {
+          "name": "Waveshare ESP32-P4 3.5",
+          "file": "firmware/1.0.6/MeshOS-Desktop-ws35-1.0.6.zip",
+          "size": 6992766,
+          "sha256": "e4711aa8023b929d99dc3c1f73150395deba67a82d89fc20785b70ed861b5f83",
+          "chip": "ESP32-P4",
+          "bmup": "meshos-desktop-waveshare_esp32p4_35.bmup"
+        }
+      }
+    },
+    {
       "version": "1.0.5",
       "date": "2026-12-17",
       "notes": "MeshOS Desktop 1.0.5 for the Waveshare 7B and 3.5, the Olimex ESP32-P4-PC, the Tanmatsu and, new in this release, the Elecrow CrowPanel Advance 5\".\n\nUpdating\n\nOpen the MeshOS App Store and use the MeshOS Desktop row, or do a full install with the MeshOS configurator at https://meshcore.co.uk/configurator/. Your settings and apps on the microSD card are kept.\n\nWhat's new\n\n\u2022 New board: Elecrow CrowPanel Advance 5\" ESP32-P4. The screen is used upright (portrait, USB port at the bottom), with touch, Wi-Fi, the battery level and the App Store. For the LoRa apps, fit an Ebyte E22-900M33S in the board's wireless module socket. Install it with the MeshOS configurator (under Elecrow); after that it updates from the App Store like the other boards.\n\u2022 2.4 GHz in Waterfall on the Waveshare boards. The Wi-Fi chip on the Waveshare 3.5 and 7B can now act as a receiver for the 2.4 GHz band (Wi-Fi, Bluetooth and anything else between 2400 and 2484 MHz), shown live in the Waterfall app while the board stays on its Wi-Fi network. To set it up: install this update; in the App Store, install \"Wi-Fi chip 2.4 GHz firmware\" and update Waterfall; open Wi-Fi Firmware and press Install (about a minute, no buttons or jumpers, your Wi-Fi settings are kept); then in Waterfall press 2.4 GHz (under More). A 3.5 without a LoRa module opens straight into it.\n\u2022 Wi-Fi Firmware on the Waveshare boards. It can now update the Wi-Fi chip on the 3.5 and 7B through the chip's own firmware, so no buttons are needed. Waveshare's original firmware stays on the chip.\n\u2022 MeshOS App Store 1.0.10 built in, so desktop icons for apps installed from the store open their app.\n\nCredits\n\nMeshOS Desktop is built on BMDS by Jason Howard (MIT licence). The licences of the third-party software it includes are on the board, under /rom/share/licenses. The 2.4 GHz firmware for the Wi-Fi chip is a separate App Store package, adapted from ESP-SDR by ESPARGOS (GPL-3.0); its source is on the MeshOS apps repository.",
@@ -128,5 +175,5 @@
       }
     }
   ],
-  "latest": "1.0.5"
+  "latest": "1.0.6"
 }
