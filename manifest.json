@@ -13,7 +13,17 @@
           "size": 7014159,
           "sha256": "4bc2f428570c94439c1a78630f8b114ca2c3ba4a216e452f74997010a6d300f1",
           "chip": "ESP32-P4",
-          "bmup": "meshos-desktop-waveshare_esp32p4_7b.bmup"
+          "bmup": "meshos-desktop-waveshare_esp32p4_7b.bmup",
+          "variants": {
+            "v3": {
+              "file": "firmware/1.0.6/MeshOS-Desktop-7b-v3-1.0.6.zip",
+              "size": 7004205,
+              "sha256": "15ba315c7196ec1fc5eea99358e989ac056bd073b5b9af2bbc7d058b482fffe5",
+              "chip": "ESP32-P4",
+              "chip_revisions": "v3.00-v3.99",
+              "bmup": "meshos-desktop-waveshare_esp32p4_7b-v3.bmup"
+            }
+          }
         },
         "crowpanel5": {
           "name": "Elecrow CrowPanel Advance 5\" ESP32-P4",
