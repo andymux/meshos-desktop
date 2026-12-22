@@ -17,8 +17,8 @@
           "variants": {
             "v3": {
               "file": "firmware/1.0.6/MeshOS-Desktop-7b-v3-1.0.6.zip",
-              "size": 7004205,
-              "sha256": "15ba315c7196ec1fc5eea99358e989ac056bd073b5b9af2bbc7d058b482fffe5",
+              "size": 6992680,
+              "sha256": "51bf68795b829de204d7d663362bb8392971687f654224c52e3189b15101dcb9",
               "chip": "ESP32-P4",
               "chip_revisions": "v3.00-v3.99",
               "bmup": "meshos-desktop-waveshare_esp32p4_7b-v3.bmup"
